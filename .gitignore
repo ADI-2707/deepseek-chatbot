@@ -1,0 +1,80 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+############################
+# Virtual environment
+############################
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+
+############################
+# Local Chroma Database
+# (Vector Store Files)
+############################
+embeddings/
+embeddings/chroma_db/
+*.sqlite3
+
+############################
+# HuggingFace / Transformers
+############################
+models/
+.cache/
+.huggingface/
+huggingface/
+hf_cache/
+transformers_cache/
+
+############################
+# Model Safetensors / shards
+############################
+*.safetensors
+*.bin
+*.pt
+
+############################
+# Checkpoints and outputs
+############################
+checkpoints/
+logs/
+tmp/
+outputs/
+runs/
+
+############################
+# Streamlit local settings
+############################
+.streamlit/
+
+############################
+# Jupyter / dev files
+############################
+.ipynb_checkpoints/
+*.ipynb
+
+############################
+# OS / IDE files
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+############################
+# Misc
+############################
+*.log
